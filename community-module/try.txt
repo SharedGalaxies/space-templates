@@ -1,0 +1,16 @@
+# Ana answers one question and lets the next one go. Run it with
+#   shared-core space try shared-core.toml quiz-night --script try.txt
+
+enter ana
+enter bo from another_galaxy without sg.shared.capability.gameplay_display.v1
+
+use ana Cantina quiz
+expect Cantina quiz
+pick ana 1
+use bo Cantina quiz
+wait 30
+expect Time is up.
+
+use bo Cantina quiz
+leave bo
+wait 60

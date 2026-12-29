@@ -1,0 +1,5 @@
+id = "camp"
+
+[[attach]]
+script = "camp.luau"
+to = "space"

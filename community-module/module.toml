@@ -1,0 +1,7 @@
+id = "community.yourname.server.script.quiz.v1"
+# Shown to the visitors who have it. The quiz is the same without.
+uses_optional = ["sg.shared.capability.gameplay_display.v1"]
+
+[[attach]]
+script = "quiz.luau"
+to = "space"

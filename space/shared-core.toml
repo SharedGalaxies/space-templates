@@ -1,0 +1,12 @@
+# A Shared Core with one Space. Paths are relative to this file. Check it with
+#   shared-core config check shared-core.toml --hosting hosting.toml
+
+bind = "127.0.0.1:7700"
+# The public key of whoever signs the adapter and visit tokens. `shared-core keygen` makes a pair.
+issuer_public_keys = ["PUT YOUR PUBLIC KEY HERE"]
+
+[[spaces]]
+space_id = "camp"
+scene_path = "scene/scene.toml"
+max_visitors = 32
+scripts = [{ name = "camp", path = "scripts/camp" }]

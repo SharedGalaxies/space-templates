@@ -1,0 +1,5 @@
+The client files in this folder are made up. They hold a level field and a hut, with everything that
+`shared-core scene check` and simulated visitors look at, and nothing that a game could show.
+
+No player's client has this world, so nobody but a simulated visitor can enter a scene that uses it. For
+players, name a world that their clients have, or put a terrain of your own into an asset pack.

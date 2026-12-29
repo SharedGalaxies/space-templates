@@ -1,0 +1,33 @@
+# What a node adds to its `shared-core.toml` so that creators can pick the module on the website of a
+# Platform, and what they can set. Such a node also needs `[platform]`: see docs/self-hosting.md.
+
+[[modules]]
+id = "community.yourname.server.script.quiz.v1"
+path = "."
+
+[hosting]
+
+[[hosting.scenes]]
+id = "cantina"
+name = "Cantina"
+blurb = "A classic cantina with a stage."
+builtin_fixture = "classic-cantina"
+
+[[hosting.modules]]
+id = "community.yourname.server.script.quiz.v1"
+name = "Quiz"
+blurb = "A terminal that asks whoever uses it, and counts the right answers."
+
+[[hosting.modules.options]]
+key = "title"
+label = "Name of the quiz"
+kind = "text"
+max_chars = 40
+
+[[hosting.modules.options]]
+key = "answer_seconds"
+label = "Seconds for an answer"
+kind = "number"
+min = 5
+max = 120
+step = 1

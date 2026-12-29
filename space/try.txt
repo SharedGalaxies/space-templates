@@ -1,0 +1,27 @@
+# Two visitors search the camp. Run it with
+#   shared-core space try shared-core.toml camp --script try.txt
+
+enter ana
+expect Welcome to the camp, ana
+enter bo from another_galaxy
+
+use ana Notice board
+expect Welcome to the camp.
+pick ana 1
+expect Walk up to a crate
+
+# From here on, chance decides which crate it is. `--seed` picks another one.
+use ana crate_north
+expect too far away
+walk ana to crate_north
+use ana crate_north
+walk ana to crate_east
+use ana crate_east
+walk bo to 0 5 in room1
+walk bo to 0 8 in room2
+walk bo to crate_indoors
+use bo crate_indoors
+
+wait 15
+expect Supplies are hidden
+leave bo

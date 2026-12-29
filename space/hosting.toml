@@ -1,0 +1,14 @@
+# What a node adds to its `shared-core.toml` so that creators can make Spaces of this scene on the
+# website of a Platform. Such a node also needs `[platform]`: see docs/self-hosting.md.
+
+[hosting]
+max_spaces = 10
+sleep_after_secs = 600
+
+[[hosting.scenes]]
+id = "camp"
+name = "Camp"
+blurb = "A campfire in a field, a hut, and supplies hidden in one of the crates."
+scene_path = "scene/scene.toml"
+max_visitors = 32
+scripts = [{ name = "camp", path = "scripts/camp" }]
